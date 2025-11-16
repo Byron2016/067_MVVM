@@ -8,3 +8,8 @@
 - Use Clases
 - Use const instead of var
 - Use This
+
+# bv_002_vite_factorypatron
+- Use Vite
+- Use factory patron
+- Use const instead of var
